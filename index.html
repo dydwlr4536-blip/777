@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제주 가족여행 3박 4일</title>
+<meta name="description" content="2026년 12월 1일~4일, 부모님과 함께하는 제주 자연·맛집 여행 계획">
+<style>
+:root{
+  --bg:#fff6ec; --card:#fffdf9; --ink:#2f3a2c; --muted:#6f6a5c; --line:#f0dcc4;
+  --accent:#b9500f; --accent-soft:#fde6d2; --warn:#8a5200; --warn-soft:#fdeccb;
+  --green:#4f7a35; --sky1:#fbd2ac; --sky2:#f9bd8a;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#1f1a17; --card:#2a231f; --ink:#f6e9da; --muted:#c2b2a0; --line:#3d332c;
+    --accent:#f2a066; --accent-soft:#3a2a20; --warn:#f0c070; --warn-soft:#352915;
+    --green:#9cc97a; --sky1:#5a3a2a; --sky2:#8a5236;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  line-height:1.65; font-size:16px;
+}
+a{color:var(--accent)}
+.wrap{max-width:900px; margin:0 auto; padding:0 16px 64px}
+header.hero{
+  background:linear-gradient(180deg,var(--sky1),var(--sky2)); color:var(--ink);
+  padding:44px 16px 0; overflow:hidden;
+}
+header.hero .in{max-width:900px; margin:0 auto}
+.eyebrow{letter-spacing:.5em; font-size:13px; font-weight:600; margin:0 0 10px; color:var(--accent)}
+header.hero h1{
+  margin:0 0 8px; font-size:clamp(28px,5.5vw,42px); letter-spacing:-.02em;
+  font-family:"Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+}
+header.hero p{margin:0}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+.chip{background:rgba(255,253,249,.7); color:#2f3a2c; padding:4px 12px; border-radius:999px; font-size:14px}
+.art{display:block; width:calc(100% + 32px); max-width:none; margin:20px -16px 0; height:auto}
+section>h2{font-family:"Noto Serif KR","Nanum Myeongjo",Georgia,serif}
+section>h2::before{content:""; display:inline-block; width:10px; height:10px; border-radius:50%; background:#e8772e; margin-right:10px; vertical-align:middle}
+nav.toc{
+  position:sticky; top:0; z-index:5; background:var(--card);
+  border-bottom:1px solid var(--line);
+}
+nav.toc .in{max-width:900px; margin:0 auto; padding:0 16px; display:flex; gap:4px; overflow-x:auto}
+nav.toc a{
+  padding:12px 12px; text-decoration:none; color:var(--muted); white-space:nowrap; font-size:14px;
+  border-bottom:2px solid transparent;
+}
+nav.toc a:hover{color:var(--accent); border-color:var(--accent)}
+section{margin-top:40px}
+h2{font-size:24px; margin:0 0 6px; letter-spacing:-.01em}
+h3{font-size:18px; margin:24px 0 8px}
+.lead{color:var(--muted); margin:0 0 16px}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:14px;
+  padding:18px 20px; margin-top:14px;
+}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:14px}
+.grid .card{margin-top:0}
+.k{font-size:13px; color:var(--muted)}
+.v{font-size:17px; font-weight:600}
+table{width:100%; border-collapse:collapse; font-size:15px}
+th,td{padding:9px 10px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line)}
+th{font-size:13px; color:var(--muted); font-weight:600}
+td.t{white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--accent); font-weight:600}
+td.n{color:var(--muted); font-size:14px}
+.scroll{overflow-x:auto}
+.day{
+  border-left:4px solid var(--accent); padding-left:16px; margin-top:20px;
+}
+.day-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:10px}
+.badge{
+  background:var(--accent-soft); color:var(--accent); font-size:13px; font-weight:600;
+  padding:2px 10px; border-radius:999px;
+}
+.indoor{
+  background:var(--accent-soft); border-radius:10px; padding:10px 14px; margin-top:12px; font-size:15px;
+}
+.note{
+  background:var(--warn-soft); color:var(--warn); border-radius:10px; padding:10px 14px;
+  margin-top:14px; font-size:14px;
+}
+details{margin-top:12px}
+summary{cursor:pointer; font-weight:600; color:var(--accent)}
+ul{padding-left:20px; margin:8px 0}
+li{margin:3px 0}
+.check{list-style:none; padding:0}
+.check li{display:flex; gap:10px; align-items:flex-start; padding:8px 0; border-bottom:1px solid var(--line)}
+.check input{margin-top:5px; width:18px; height:18px; accent-color:var(--accent); flex:none}
+.check label{cursor:pointer}
+.check input:checked + label{color:var(--muted); text-decoration:line-through}
+.bar{display:flex; height:14px; border-radius:7px; overflow:hidden; margin:10px 0 4px}
+.bar span{display:block}
+.legend{display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13px; color:var(--muted)}
+.legend i{display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px}
+footer{margin-top:48px; color:var(--muted); font-size:13px; text-align:center}
+@media (max-width:560px){
+  th,td{padding:8px 6px; font-size:14px}
+  td.t{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <p class="eyebrow">JEJU · 제주</p>
+    <h1>제주 가족여행 3박 4일</h1>
+    <p>2026년 12월 1일(화) ~ 12월 4일(금) · 부모님과 함께하는 자연·맛집 여행</p>
+    <div class="chips">
+      <span class="chip">대구 출발</span>
+      <span class="chip">3명</span>
+      <span class="chip">렌터카</span>
+      <span class="chip">롯데호텔 제주 2박 + 롯데시티호텔 제주공항 1박</span>
+      <span class="chip">예산 500만원</span>
+    </div>
+  </div>
+    <svg class="art" viewBox="0 0 900 260" role="img" aria-label="제주 풍경 일러스트: 한라산, 바다, 등대, 폭포, 귤나무" preserveAspectRatio="xMidYMax slice">
+      <circle cx="120" cy="52" r="20" fill="#f07a2a"/>
+      <ellipse cx="300" cy="40" rx="34" ry="7" fill="#fff4e6" opacity=".8"/>
+      <ellipse cx="640" cy="70" rx="40" ry="8" fill="#fff4e6" opacity=".8"/>
+      <path d="M0 176 L190 112 Q260 100 330 112 L560 176 Z" fill="#ee8a55"/>
+      <path d="M560 176 Q620 150 700 176 Z" fill="#6f9b4a"/>
+      <rect x="0" y="176" width="900" height="40" fill="#f6b88a"/>
+      <g transform="translate(480 140)">
+        <rect x="-5" y="0" width="10" height="34" fill="#fffaf2"/>
+        <rect x="-7" y="-8" width="14" height="8" fill="#fffaf2"/>
+        <rect x="-4" y="-12" width="8" height="4" fill="#7a7872"/>
+      </g>
+      <path d="M0 206 Q150 178 330 196 T620 190 T900 200 L900 260 L0 260 Z" fill="#89a94b"/>
+      <path d="M0 226 Q160 206 360 222 T700 214 T900 226 L900 260 L0 260 Z" fill="#5f8d3e"/>
+      <path d="M600 214 L610 184 Q650 170 700 178 L740 190 L760 214 Z" fill="#4a4a45"/>
+      <path d="M676 182 L676 214" stroke="#fffaf2" stroke-width="6" opacity=".9"/>
+      <path d="M690 184 L690 214" stroke="#fffaf2" stroke-width="3" opacity=".8"/>
+      <path d="M0 250 Q220 232 430 244 T900 240 L900 260 L0 260 Z" fill="#3a3b38"/>
+      <g fill="#f07a2a">
+        <circle cx="52" cy="238" r="11"/><circle cx="84" cy="246" r="9"/><circle cx="830" cy="236" r="11"/><circle cx="858" cy="246" r="9"/>
+      </g>
+      <g fill="#3f6b2d">
+        <ellipse cx="38" cy="226" rx="12" ry="5" transform="rotate(-30 38 226)"/><ellipse cx="70" cy="230" rx="12" ry="5" transform="rotate(20 70 230)"/>
+        <ellipse cx="818" cy="224" rx="12" ry="5" transform="rotate(-30 818 224)"/><ellipse cx="846" cy="230" rx="12" ry="5" transform="rotate(20 846 230)"/>
+      </g>
+      <g fill="#e7b23a">
+        <circle cx="400" cy="246" r="4"/><circle cx="414" cy="242" r="4"/><circle cx="428" cy="247" r="4"/><circle cx="442" cy="243" r="4"/>
+      </g>
+      <path d="M760 70 l24 -4 l-4 4 l8 4 z" fill="#fffaf2"/>
+    </svg>
+</header>
+
+<nav class="toc">
+  <div class="in">
+    <a href="#overview">개요</a>
+    <a href="#stay">숙소</a>
+    <a href="#budget">예산</a>
+    <a href="#day1">1일차</a>
+    <a href="#day2">2일차</a>
+    <a href="#day3">3일차</a>
+    <a href="#day4">4일차</a>
+    <a href="#design">설계</a>
+    <a href="#todo">체크리스트</a>
+    <a href="#sources">출처</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="overview">
+  <h2>여행 개요</h2>
+  <p class="lead">하루에 한 권역만 돌며, 하루 종일 여유롭게 즐기는 일정입니다.</p>
+  <div class="grid">
+    <div class="card"><div class="k">기간</div><div class="v">12/1(화) ~ 12/4(금), 3박 4일</div></div>
+    <div class="card"><div class="k">인원</div><div class="v">부모님 + 본인, 3명</div></div>
+    <div class="card"><div class="k">항공</div><div class="v">12/1 오전 11시 도착<br>12/4 오후 3시 출발</div></div>
+    <div class="card"><div class="k">테마</div><div class="v">자연 경관, 맛집, 여유로운 일정</div></div>
+    <div class="card"><div class="k">이동</div><div class="v">렌터카</div></div>
+    <div class="card"><div class="k">예산</div><div class="v">500만원 (항공권 포함 총액)</div></div>
+  </div>
+  <div class="note">
+    영업시간, 휴무일, 가격은 블로그·예약 사이트 기준이라 출처마다 다릅니다. 방문 전에 반드시 확인하세요. 12월 초 일몰은 오후 5시 30분 전후라 야외 일정은 오후 4시 전에 마치도록 짰습니다.
+  </div>
+
+  <h3>한눈에 보기</h3>
+  <div class="card scroll">
+    <table>
+      <tr><th>일차</th><th>권역</th><th>핵심 코스</th><th>숙소</th></tr>
+      <tr><td>1일차 12/1</td><td>제주시 → 서쪽 → 중문</td><td>애월 해안도로, 곽지·협재 해변</td><td>롯데호텔 제주</td></tr>
+      <tr><td>2일차 12/2</td><td>서귀포·남쪽</td><td>주상절리, 천제연폭포, 올레시장, 정방폭포</td><td>롯데호텔 제주 (연박)</td></tr>
+      <tr><td>3일차 12/3</td><td>동쪽 → 제주시</td><td>섭지코지, 성산일출봉, 함덕</td><td>롯데시티호텔 제주공항</td></tr>
+      <tr><td>4일차 12/4</td><td>제주시 → 귀가</td><td>도두봉·용두암, 동문시장</td><td>-</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="stay">
+  <h2>숙소</h2>
+  <p class="lead">중문에서 연박해 짐 이동을 없애고, 마지막 밤은 공항 근처로 옮깁니다.</p>
+  <div class="card scroll">
+    <table>
+      <tr><th>박</th><th>날짜</th><th>숙소</th><th>이유</th></tr>
+      <tr><td>1~2박</td><td>12/1 ~ 12/3</td><td><b>롯데호텔 제주</b> (서귀포·중문)</td><td>2일차 남쪽 코스와 가깝고 연박으로 여유 확보</td></tr>
+      <tr><td>3박</td><td>12/3 ~ 12/4</td><td><b>롯데시티호텔 제주공항</b> (제주시)</td><td>4일차 렌터카 반납·공항 이동 부담 최소화</td></tr>
+    </table>
+  </div>
+  <div class="note">
+    12월 실제 요금과 3인 투숙 가능 객실은 아직 확인 전입니다. 참고값(날짜 불명)은 롯데호텔 제주 패밀리트윈 1박 약 39.9만~46.0만원, 롯데시티호텔 제주공항 슈페리어 패밀리트윈 1박 약 35.2만원입니다. 성인 3명이 패밀리트윈에 묵을 수 있는지 호텔에 문의하세요.
+  </div>
+  <details>
+    <summary>탈락한 후보 보기</summary>
+    <ul>
+      <li>제주신라호텔: 객실 요금 정보를 찾지 못함</li>
+      <li>부영호텔&amp;리조트 제주: 수영장·폭포와 가까우나 요금 미확인</li>
+      <li>베스트 웨스턴 제주: 가장 저렴한 후보(최저 EUR62 표기)</li>
+    </ul>
+  </details>
+</section>
+
+<section id="budget">
+  <h2>예산</h2>
+  <p class="lead">총 500만원(항공권 포함). 금액은 추정치이며 예약하면서 실제 금액으로 바꿉니다.</p>
+  <div class="card">
+    <div class="bar" aria-hidden="true">
+      <span style="width:32%;background:#d9631e"></span>
+      <span style="width:28%;background:#4f7a35"></span>
+      <span style="width:8%;background:#e7b23a"></span>
+      <span style="width:8%;background:#8aa84b"></span>
+      <span style="width:4%;background:#7a7872"></span>
+      <span style="width:6%;background:#c98a5b"></span>
+      <span style="width:14%;background:#cdbfae"></span>
+    </div>
+    <div class="legend">
+      <span><i style="background:#d9631e"></i>숙소</span>
+      <span><i style="background:#4f7a35"></i>식비</span>
+      <span><i style="background:#e7b23a"></i>항공</span>
+      <span><i style="background:#8aa84b"></i>렌터카</span>
+      <span><i style="background:#7a7872"></i>입장료</span>
+      <span><i style="background:#c98a5b"></i>선물</span>
+      <span><i style="background:#cdbfae"></i>예비비</span>
+    </div>
+    <div class="scroll" style="margin-top:12px">
+    <table>
+      <tr><th>항목</th><th>배분</th><th>비중</th><th>비고</th></tr>
+      <tr><td>숙소</td><td>160만원</td><td>32%</td><td>롯데호텔 제주 2박 + 롯데시티호텔 제주공항 1박. 참고값 합계 약 115만~127만원</td></tr>
+      <tr><td>식비</td><td>140만원</td><td>28%</td><td>3명 × 4일, 맛집·카페 포함</td></tr>
+      <tr><td>항공</td><td>40만원</td><td>8%</td><td>대구↔제주 왕복 3명</td></tr>
+      <tr><td>렌터카</td><td>40만원</td><td>8%</td><td>4일 대여, 보험, 유류비</td></tr>
+      <tr><td>입장료·체험</td><td>20만원</td><td>4%</td><td></td></tr>
+      <tr><td>선물·기념품</td><td>30만원</td><td>6%</td><td></td></tr>
+      <tr><td>예비비</td><td>70만원</td><td>14%</td><td>일정 변경, 택시 이용 등</td></tr>
+      <tr><td><b>합계</b></td><td><b>500만원</b></td><td><b>100%</b></td><td></td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="day1">
+  <h2>1일차 · 12/1 (화)</h2>
+  <p class="lead">제주시 → 서쪽 해안 → 중문</p>
+  <div class="day">
+    <div class="card scroll">
+      <table>
+        <tr><th>시간</th><th>일정</th><th>메모</th></tr>
+        <tr><td class="t">11:00</td><td>제주공항 도착, 렌터카 픽업</td><td class="n">셔틀 대기·수속으로 약 1시간 소요 가정</td></tr>
+        <tr><td class="t">12:15</td><td>점심: 공항 근처 고기국수 (고국수, 자매국수, 올래국수 중 택1)</td><td class="n">점심 피크 웨이팅 가능, 영업시간 확인 필요</td></tr>
+        <tr><td class="t">14:00</td><td>애월 해안도로 드라이브, 해안 카페 (애월더선셋 등)</td><td class="n">바람이 강하면 카페 중심으로</td></tr>
+        <tr><td class="t">15:45</td><td>곽지 또는 협재 해변 산책 (한담해안산책로는 일부만)</td><td class="n">일몰 전 가볍게</td></tr>
+        <tr><td class="t">17:30</td><td>중문으로 이동 (약 1시간)</td><td class="n"></td></tr>
+        <tr><td class="t">18:30</td><td>롯데호텔 제주 체크인 후 저녁: 갈치조림(이조은식당 등) 또는 흑돼지(목포고을 등)</td><td class="n">저녁 피크, 예약·대기 등록 확인</td></tr>
+      </table>
+    </div>
+    <div class="indoor"><b>실내 대안</b> · 비·강풍이면 해안 산책을 줄이고 애월 해안 카페에 머뭅니다.</div>
+    <details>
+      <summary>리서치 상세</summary>
+      <h3>점심 후보 (공항 근처)</h3>
+      <ul>
+        <li><b>고국수</b>: 고기국수, 공항에서 약 7분, 09:00~20:30 또는 21:00 표기(브레이크 15:00~17:00 표기도 있음), 주차 가능</li>
+        <li><b>자매국수</b>: 고기국수, 09:00~18:00, 브레이크 14:30~16:10, 수요일 휴무 표기 (12/1은 화요일이라 영업일)</li>
+        <li><b>올래국수 본점</b>: 고기국수 단일 메뉴, 일요일 휴무, 오후 3시경 마감 표기</li>
+      </ul>
+      <h3>코스 후보</h3>
+      <ul>
+        <li><b>한담해안산책로</b>: 애월~곽지 1.2km. 왕복 2.4km라 부모님 체력에 따라 일부만 걷기</li>
+        <li><b>곽지해수욕장</b>: 공영주차장 유료 표기 / <b>협재해수욕장</b>: 무료 주차장 표기</li>
+        <li><b>애월더선셋</b>: 바다 전망 브런치 카페, 10:00~19:00 또는 20:00 표기</li>
+      </ul>
+      <h3>저녁 후보 (중문)</h3>
+      <ul>
+        <li><b>이조은식당</b>: 갈치 세트 2인 소 3만원·대 4만원 표기</li>
+        <li><b>목포고을</b>: 흑돼지, 매일 12:00~22:30, 예약 불가, 주차 가능</li>
+        <li>돈이랑, 다다익고정육점식당, 칠돈가: 중문 일대 흑돼지 전문점</li>
+        <li>저녁 6~8시에는 대기가 늘어난다는 내용이 있어, 캐치테이블 대기 등록 여부를 확인</li>
+      </ul>
+      <div class="note">12/1 일몰 시각은 17:35 표기를 한 곳에서만 찾았고 기준이 불명확합니다. 한국천문연구원 정보에서 직접 확인하세요.</div>
+    </details>
+  </div>
+</section>
+
+<section id="day2">
+  <h2>2일차 · 12/2 (수)</h2>
+  <p class="lead">서귀포·남쪽 자연 경관</p>
+  <div class="day">
+    <div class="card scroll">
+      <table>
+        <tr><th>시간</th><th>일정</th><th>메모</th></tr>
+        <tr><td class="t">08:30</td><td>호텔 조식</td><td class="n"></td></tr>
+        <tr><td class="t">10:00</td><td>주상절리 (중문대포해안)</td><td class="n">산책로가 짧아 부모님과 부담 없음</td></tr>
+        <tr><td class="t">11:30</td><td>천제연폭포 또는 여미지식물원</td><td class="n">날씨에 따라 선택. 천제연폭포는 17:20~17:30 마감</td></tr>
+        <tr><td class="t">13:00</td><td>점심: 가람돌솥밥 (전복돌솥밥)</td><td class="n">영업 08:30~21:00, 준비시간 16:00~17:00, 점심 웨이팅 확인 필요</td></tr>
+        <tr><td class="t">15:00</td><td>서귀포 올레시장 구경, 간식</td><td class="n">동절기 07:00~20:00</td></tr>
+        <tr><td class="t">16:30</td><td>정방폭포 또는 새연교</td><td class="n">정방폭포 17:30 마감, 일몰 전 마무리</td></tr>
+        <tr><td class="t">18:30</td><td>저녁 후 호텔 휴식</td><td class="n">1일차에 갈치조림을 먹었다면 흑돼지·해산물</td></tr>
+      </table>
+    </div>
+    <div class="indoor"><b>실내 대안</b> · 여미지식물원 온실 (12~2월 실내시설 09:00~17:00 표기, 입장 마감 확인 필요). 서귀포 시내 미술관은 추가 조사가 필요합니다.</div>
+    <details>
+      <summary>리서치 상세</summary>
+      <h3>코스 운영 정보 (확인 필요)</h3>
+      <ul>
+        <li><b>천제연폭포</b>: 09:00~17:20 또는 17:30, 연중무휴 (문의 064-760-6331)</li>
+        <li><b>여미지식물원</b>: 12~2월 실내시설 09:00~17:00 또는 동절기 08:30~18:00(입장 마감 17:00) 표기</li>
+        <li><b>정방폭포</b>: 09:00~17:30, 연중무휴</li>
+        <li><b>새연교</b>: 무료, 상시 개방, 야간 점등 시간 확인 필요 (문의 064-760-3471)</li>
+      </ul>
+      <h3>점심 후보</h3>
+      <ul>
+        <li><b>가람돌솥밥</b> (중문관광로 332): 전복돌솥밥, 성게전복돌솥밥, 전복해물뚝배기, 연중무휴 (전화 0507-1432-1200)</li>
+        <li><b>명진전복</b>: 전복죽 13,000원, 전복돌솥밥 16,000원 표기. 위치·영업시간 미확인</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="day3">
+  <h2>3일차 · 12/3 (목)</h2>
+  <p class="lead">동쪽 자연 경관 → 제주시</p>
+  <div class="day">
+    <div class="card scroll">
+      <table>
+        <tr><th>시간</th><th>일정</th><th>메모</th></tr>
+        <tr><td class="t">08:30</td><td>체크아웃, 조식</td><td class="n">짐을 차에 싣고 출발</td></tr>
+        <tr><td class="t">10:00</td><td>표선·성읍 방면 이동 (약 1시간)</td><td class="n"></td></tr>
+        <tr><td class="t">11:30</td><td>섭지코지 산책</td><td class="n">바람이 강하니 방한 필수, 입장료·시간 확인 필요</td></tr>
+        <tr><td class="t">13:00</td><td>점심: 섭지해녀의집 (성게미역국)</td><td class="n">07:30~18:30, 12,000원 표기. 대안: 백기해녀의집, 제주로운청해원</td></tr>
+        <tr><td class="t">14:30</td><td>성산일출봉 (정상은 선택, 아래 전망만 봐도 충분)</td><td class="n">06:00~18:00, 매표 마감 17:00, 성인 5,000원, 정상까지 20~30분</td></tr>
+        <tr><td class="t">16:00</td><td>제주시 방향 이동 (약 1시간)</td><td class="n">함덕 해변 카페 경유 가능</td></tr>
+        <tr><td class="t">18:00</td><td>롯데시티호텔 제주공항 체크인</td><td class="n"></td></tr>
+        <tr><td class="t">19:00</td><td>저녁: 늘봄흑돼지 (노형동) 우선, 예약 확인</td><td class="n">숙성도는 대기 약 2시간이라 제외</td></tr>
+      </table>
+    </div>
+    <div class="indoor"><b>실내 대안</b> · 아쿠아플라넷 제주. 요금이 자료마다 달라(대인 약 4만원대) 공식 예매 페이지 확인이 필요하고, 입장 마감은 17:30 표기입니다.</div>
+    <details>
+      <summary>리서치 상세</summary>
+      <ul>
+        <li>성산일출봉은 매달 첫째 주 월요일 휴무라 12/7(월)은 쉽니다. 12/3과는 겹치지 않습니다.</li>
+        <li><b>백기해녀의집</b>: 07:30 영업 시작, 광치기해변·일출봉 조망</li>
+        <li><b>제주로운청해원</b>: 08:00~21:30, 라스트오더 21:00, 세트 1인 18,000원 표기, 아쿠아플라넷에서 도보 10~15분</li>
+        <li><b>늘봄흑돼지</b> (한라대학로 12): 11:00 영업 시작, 주차장·프라이빗 룸</li>
+        <li><b>더한근</b>: 연탄불 흑돼지, 한 근(600g)이 2인 기준</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="day4">
+  <h2>4일차 · 12/4 (금)</h2>
+  <p class="lead">제주시 마무리 → 귀가</p>
+  <div class="day">
+    <div class="card scroll">
+      <table>
+        <tr><th>시간</th><th>일정</th><th>메모</th></tr>
+        <tr><td class="t">09:00</td><td>조식, 체크아웃</td><td class="n"></td></tr>
+        <tr><td class="t">10:00</td><td>용두암 또는 도두봉 산책 (공항 근처)</td><td class="n">짧은 코스, 소요시간·입장 여부 확인 필요</td></tr>
+        <tr><td class="t">11:00</td><td>선물 구매 (동문시장)</td><td class="n">재래시장 08:00~21:00 표기, 점포별 시간 상이, 주차 최초 30분 무료</td></tr>
+        <tr><td class="t">12:00</td><td>점심: 동문시장·공항 근처</td><td class="n">12:45 전에 마치기 (13:00 렌터카 반납)</td></tr>
+        <tr><td class="t">13:00</td><td>렌터카 반납 (연료 확인)</td><td class="n">반납 후 셔틀로 공항 이동</td></tr>
+        <tr><td class="t">13:30</td><td>제주공항 도착, 탑승 수속</td><td class="n">출발 1시간 전 도착 목표</td></tr>
+        <tr><td class="t">15:00</td><td>제주공항 출발 → 대구</td><td class="n"></td></tr>
+      </table>
+    </div>
+    <div class="indoor"><b>실내 대안</b> · 산책 대신 숙소 근처 카페에서 쉬거나 시장·쇼핑을 먼저 하고, 반납 시간은 그대로 지킵니다.</div>
+    <details>
+      <summary>리서치 상세</summary>
+      <ul>
+        <li>도두봉 산책 소요시간과 용두암 입장 정보는 검색에서 찾지 못했습니다.</li>
+        <li>동문시장 주차장은 최초 30분 무료, 이후 15분당 500원 표기. 노상주차장은 저녁 6시에 마감한다는 자료가 있습니다.</li>
+        <li>렌터카 반납 장소와 셔틀 운영 시간은 업체별로 확인하세요.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="design">
+  <h2>설계 원칙과 대응</h2>
+  <div class="grid">
+    <div class="card"><b>하루 1개 권역</b><br><span class="k">이동 시간을 줄여 여유를 확보합니다.</span></div>
+    <div class="card"><b>야외는 오후 4시 전에</b><br><span class="k">12월 일몰이 17:30경입니다.</span></div>
+    <div class="card"><b>일차마다 실내 대안</b><br><span class="k">비·강풍에 대비합니다.</span></div>
+    <div class="card"><b>걷는 거리는 짧게</b><br><span class="k">부모님 동반 일정입니다.</span></div>
+  </div>
+  <h3>제외 조건</h3>
+  <ul>
+    <li>장거리 등산, 긴 계단 코스</li>
+    <li>1시간 이상 웨이팅이 필요한 식당</li>
+    <li>하루에 동서를 오가는 일정</li>
+  </ul>
+  <h3>리스크와 대응</h3>
+  <div class="card scroll">
+    <table>
+      <tr><th>변수</th><th>대응</th></tr>
+      <tr><td>강풍·비</td><td>해당 일차의 실내 대안으로 교체</td></tr>
+      <tr><td>식당 웨이팅</td><td>예약 또는 대기 등록, 후보 2곳 확보</td></tr>
+      <tr><td>4일차 지연</td><td>렌터카 반납과 공항 도착 시간에 30분 여유</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="todo">
+  <h2>예약·확인 체크리스트</h2>
+  <p class="lead">체크한 내용은 이 브라우저에만 저장됩니다.</p>
+  <div class="card">
+    <ul class="check" id="checklist">
+      <li><input type="checkbox" id="c1"><label for="c1">항공권 (왕복, 12/1 오전 11시 도착 / 12/4 오후 3시 출발)</label></li>
+      <li><input type="checkbox" id="c2"><label for="c2">렌터카 예약 (보험 확인, 4일차 13:00 반납 가능 여부)</label></li>
+      <li><input type="checkbox" id="c3"><label for="c3">롯데호텔 제주 예약 (12/1~12/3, 2박): 12월 요금, 3인 객실, 온천·조식 확인</label></li>
+      <li><input type="checkbox" id="c4"><label for="c4">롯데시티호텔 제주공항 예약 (12/3~12/4, 1박): 12월 요금, 3인 객실, 주차 확인</label></li>
+      <li><input type="checkbox" id="c5"><label for="c5">식당 예약·대기 등록: 1일차 저녁, 2일차 점심, 3일차 점심·저녁</label></li>
+      <li><input type="checkbox" id="c6"><label for="c6">방한 준비: 바람막이, 모자, 장갑</label></li>
+      <li><input type="checkbox" id="c7"><label for="c7">출발 2~3일 전 날씨 확인 후 일차별 실내 대안 선택</label></li>
+      <li><input type="checkbox" id="c8"><label for="c8">12/1 일몰 시각 확인 (한국천문연구원)</label></li>
+    </ul>
+  </div>
+  <h3>아직 찾지 못한 정보</h3>
+  <ul>
+    <li>대포주상절리 요금, 섭지코지 입장료·운영시간, 도두봉 소요시간, 용두암 입장 정보</li>
+    <li>천제연폭포, 정방폭포, 여미지식물원 성인 요금</li>
+    <li>서귀포 시내 미술관 후보 (2일차 실내 대안 보강)</li>
+    <li>롯데호텔 제주·롯데시티호텔 제주공항의 12/1~12/4 실제 요금</li>
+  </ul>
+</section>
+
+<section id="sources">
+  <h2>출처</h2>
+  <p class="lead">정보는 아래 사이트의 검색 결과를 바탕으로 했습니다. 최신 정보는 공식 채널에서 확인하세요.</p>
+  <div class="card">
+    <h3 style="margin-top:0">1일차</h3>
+    <ul>
+      <li><a href="https://www.jeju.com/blog/restaurants-jeju-airport-haejangguk">제주공항 근처 맛집 11곳</a></li>
+      <li><a href="https://www.trvlogue.com/ko/goguksu-jeju-airport-breakfast">고국수</a> · <a href="https://www.trvlogue.com/ko/jamae-guksu-jeju-airport">자매국수</a> · <a href="https://www.trvlogue.com/ko/ollae-guksu-jeju-review">올래국수</a></li>
+      <li><a href="https://www.jeju.com/blog/spots-jeju-west-attractions">제주 서쪽 가볼만한곳 16곳</a></li>
+      <li><a href="https://www.telltrip.com/domestic-travel/jeju-handam-beach-sunset-walking-trail/">한담해변 산책로</a></li>
+      <li><a href="https://brunch.co.kr/@smartmap/33">제주 중문 맛집 지도</a></li>
+    </ul>
+    <h3>2일차</h3>
+    <ul>
+      <li><a href="https://www.jeju.com/blog/spots-jeju-south-attractions">제주 남쪽 가볼만한곳 15곳</a></li>
+      <li><a href="https://www.yugacrew.com/crewletter/jungmun-places-to-visit">중문 가볼만한 곳</a> · <a href="https://www.yugacrew.com/crewletter/seogwipo-places-to-visit">서귀포 가볼만한 곳</a></li>
+      <li><a href="https://hotplacehunter.co.kr/theme/article/55571/">중문 전복 맛집 정보</a></li>
+    </ul>
+    <h3>3일차</h3>
+    <ul>
+      <li><a href="https://xn--ok0b236bp0a.com/place/11424">성산일출봉 안내</a></li>
+      <li><a href="https://www.jeju.com/blog/jeju-december-travel-spots">제주 12월 여행지</a></li>
+      <li><a href="https://www.yugacrew.com/crewletter/seongsan-places-to-visit">성산 가볼만한 곳</a></li>
+      <li><a href="https://brunch.co.kr/@easystep/63">신제주·노형동 맛집 지도</a></li>
+    </ul>
+    <h3>4일차</h3>
+    <ul>
+      <li><a href="https://v.daum.net/v/tZye9eLZl3">제주동문시장 맛집 리스트</a></li>
+      <li><a href="https://www.trvlogue.com/ko/dongmun-night-market-jeju">동문 야시장</a></li>
+    </ul>
+    <h3>숙소</h3>
+    <ul>
+      <li><a href="https://www.hotelscombined.co.kr/Hotel/Lotte_Hotel_Jeju.htm">롯데호텔 제주</a></li>
+      <li><a href="https://www.hotelscombined.co.kr/Hotel/Lotte_City_Hotel_Jeju.htm">롯데시티호텔 제주공항</a></li>
+      <li><a href="https://www.yeogi.com/domestic-accommodations/6820">롯데시티호텔 제주 (여기어때)</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>제주 가족여행 계획 · 2026년 12월 1일~4일</footer>
+
+</main>
+
+<script>
+(function(){
+  var key = "jeju-trip-checklist";
+  var boxes = document.querySelectorAll("#checklist input[type=checkbox]");
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || "{}"); } catch(e) {}
+  boxes.forEach(function(b){
+    if (saved[b.id]) b.checked = true;
+    b.addEventListener("change", function(){
+      saved[b.id] = b.checked;
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch(e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
